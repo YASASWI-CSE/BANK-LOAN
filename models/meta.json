@@ -1,0 +1,22 @@
+{
+  "features": [
+    "ApplicantIncome",
+    "CoapplicantIncome",
+    "LoanAmount",
+    "Loan_Amount_Term",
+    "Credit_History",
+    "Dependents",
+    "Education",
+    "Self_Employed",
+    "Property_Area"
+  ],
+  "metrics": {
+    "best_model": "RandomForest",
+    "accuracy": 0.8455,
+    "precision": 0.8587,
+    "recall": 0.9294,
+    "f1": 0.8927,
+    "roc_auc": 0.8359,
+    "baseline_accuracy_always_approve": 0.6911
+  }
+}
