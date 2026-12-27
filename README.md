@@ -1,7 +1,7 @@
 # 🏦 Bank Loan Approval Prediction
 
 End-to-end machine learning project that predicts whether a loan application will be approved,
-with a Streamlit web app for live predictions.
+with a Streamlit web app for live predictions will be shown.
 
 ## Highlights
 - Single scikit-learn `Pipeline` (feature engineering → imputation → scaling/encoding → model), so there is no train/serve skew
